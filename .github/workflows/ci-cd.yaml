@@ -21,7 +21,9 @@ jobs:
 
     name: Java Maven CI
     runs-on: ubuntu-latest
-
+    defaults :
+      run:
+        working-directory: java-maven-cicd
     steps:
 
       # Checkout GitHub repository
