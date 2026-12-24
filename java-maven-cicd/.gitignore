@@ -1,0 +1,14 @@
+
+target/
+*.jar
+*.class
+
+.idea/
+.vscode/
+
+*.log
+
+.env
+*.pem
+github-actions-ec2
+github-actions-ec2.pub
