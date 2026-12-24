@@ -28,11 +28,11 @@ jobs:
 
       # Checkout GitHub repository
       - name: Checkout Source Code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       # Install Java 21
       - name: Setup JDK 21
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '21'
@@ -66,7 +66,7 @@ jobs:
          find target -type f -name "*.jar"
     
      
-
+      #upload to github
       - name: Upload JAR Artifact
        uses: actions/upload-artifact@v5
        with:
