@@ -55,10 +55,17 @@ jobs:
       # Build executable JAR
       - name: Maven Package
         run: mvn package -DskipTests
-
-      # Verify generated artifact
+       # Verify generated artifact
       - name: Verify Build Artifact
         run: ls -lh target/*.jar
+      - name: Check Build Output
+        run: |
+         pwd
+         ls -la
+         ls -lah target/
+         find target -type f -name "*.jar"
+    
+     
 
       # Upload JAR to GitHub Actions
       - name: Upload JAR Artifact
