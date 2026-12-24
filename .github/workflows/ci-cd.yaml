@@ -67,11 +67,10 @@ jobs:
     
      
 
-      # Upload JAR to GitHub Actions
       - name: Upload JAR Artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: java-maven-cicd
-          path: target/java-demo-1.0.0.jar
-          if-no-files-found: error
-          retention-days: 7
+       uses: actions/upload-artifact@v5
+       with:
+       name: java-maven-cicd
+       path: target/java-demo-1.0.0.jar
+       if-no-files-found: error
+       retention-days: 7
