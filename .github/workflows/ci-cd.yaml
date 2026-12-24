@@ -64,7 +64,7 @@ jobs:
 
       # 8. Upload JAR Artifact
       - name: Upload JAR Artifact
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v4
         with:
           name: java-maven-cicd
           path: target/java-demo-1.0.0.jar
