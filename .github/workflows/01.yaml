@@ -1,0 +1,10 @@
+name: single job docker file
+on: push
+jobs:
+  deploy:
+   runs-on: ubuntu-latest
+   steps:
+     - uses: actions/checkout@4
+     - run: mvn packages
+     - run: docker build -t image1:v1 .
+     - run: docker push image1:v1 
