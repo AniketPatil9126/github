@@ -16,6 +16,7 @@ jobs:
   build:
     name: Java Maven CI
     runs-on: ubuntu-latest
+    default: working-directory:java-maven-cicd
 
     steps:
       - name: Checkout Source Code
